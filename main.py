@@ -26,3 +26,4 @@ if __name__=='__main__':
         env.show_map() # Re-blit map
         env.show_robot(robot) # Re-blit robot
         pygame.display.update() # Update display
+        print(robot.x) # Print robot state to terminal
